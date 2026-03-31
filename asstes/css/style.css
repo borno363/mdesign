@@ -1,0 +1,414 @@
+/*======== common css section start ========*/
+:root {
+    --primary-font: "Josefin Sans", sans-serif;
+    --scondary-font: 'Poppins', sans-serif;
+    --primary-Text-Color: #11161e;
+    --common-white: #ffffff;
+    --primary-1st-Color: #0DB760;
+    --primary-2nd-Color: #f3f3f3;
+    --primary-3d-Color: #c5bfbf;
+    --common-black: #000000;
+  }
+  .form-control:focus {
+    outline: 0;
+    box-shadow: none;
+  }
+  html,body {
+    font-family: var(--primary-font);
+    background-color: var(--common-white);
+    scroll-behavior: smooth;
+  }
+  
+  p {
+    font-family: var(--scondary-font);
+  }
+  
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul,
+  ol,
+  span,
+  small {
+    margin: 0;
+    padding: 0;
+  }
+  ol,
+  ul {
+    list-style-type: none;
+  }
+  a,
+  a:hover {
+    text-decoration: none;
+  }
+ 
+
+
+  /*==== nav css section start ====*/
+#mynav {
+  background: var(--primary-2nd-Color);
+  position: sticky;
+  top: 0;
+  right: 0;
+  z-index: 99999;
+}
+#mynav ul li .nav_ancor {
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--primary-Text-Color);
+  font-family: var(--secondary-font);
+  padding: 6px 18px;
+  transition: 0.67s;
+  margin: 0 15px;
+}
+#mynav ul li .nav_ancor:hover{
+  color: var(--primary-1st-Color);
+}
+#mynav .btn {
+  border-radius: 05px;
+}
+#mynav .btn:hover {
+  border-radius: 05px;
+  transition: 0.67s;
+}
+/*==== nav css section end ====*/
+
+
+/* banner css section start */
+#banner {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr auto;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 40px; 
+    max-width: 1440px;
+    margin: 0 auto;
+    overflow: hidden; 
+}
+#banner > div.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-right: 20px;
+}
+#banner > div.content > span.badge {
+    display: inline-block;
+    color: var(--primary-1st-Color);
+    border: 1px solid var(--primary-1st-Color);
+    border-radius: 30px;
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    align-self: flex-start;
+}
+#banner > div.content > h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--common-black);
+}
+#banner > div.content > h1 > span.green {
+    color: var(--primary-1st-Color);
+}
+#banner > div.content > p {
+    font-size: 1.1rem;
+    color: var(--primary-Text-Color);
+    max-width: 500px;
+}
+#banner > div.content > div.cta-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 15px;
+}
+#banner > div.content > div.cta-group > a.btn-primary {
+    display: inline-block;
+    background-color: var(--primary-1st-Color);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+#banner > div.content > div.cta-group > a.btn-primary:hover {
+    background-color: #00a05a; 
+}
+#banner > div.content > div.cta-group > a.link-portfolio {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--common-black);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.35s;
+}
+#banner > div.content > div.cta-group > a.link-portfolio:hover {
+    color: var(--primary-1st-Color);
+}
+#banner > div.content > div.cta-group > a.link-portfolio > i {
+    color: var(--primary-1st-Color); 
+    font-size: 0.9rem;
+}
+#banner > div.visual {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding-left: 20px;
+}
+
+#banner > div.visual > img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* --- Socials Column Styles --- */
+#banner > div.socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20px;
+}
+#banner > div.socials > span.social-text {
+    color: var(--primary-1st-Color);
+    font-size: 0.9rem;
+    font-weight: 500;
+    writing-mode: vertical-rl; 
+    transform: rotate(180deg); 
+}
+
+/* Social icons wrapper styles */
+#banner > div.socials > div.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Social icon link styles */
+#banner > div.socials > div.social-icons > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    color: var(--primary-1st-Color);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+#banner > div.socials > div.social-icons > a:hover {
+    transform: scale(1.1); 
+}
+@media (max-width: 1024px) {
+    #banner {
+        grid-template-columns: 1fr auto;
+        gap: 30px;
+        padding: 60px 20px;
+    }
+    #banner > div.socials {
+        display: none; 
+    }
+}
+@media (max-width: 768px) {
+    #banner {
+        grid-template-columns: 1fr; 
+        text-align: center;
+        gap: 50px;
+    }
+    #banner > div.content {
+        align-items: center;
+        padding-right: 0;
+    }
+    #banner > div.content > span.badge {
+        align-self: center;
+    }
+    #banner > div.content > h1 {
+        font-size: 2.2rem;
+    }
+    #banner > div.content > p {
+        max-width: 100%;
+    }
+    #banner > div.content > div.cta-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #banner > div.visual {
+        order: -1; 
+        padding-left: 0;
+    }
+}
+/* banner css section end */
+
+
+/* about page icon offer css scetion start */
+#about_page_icon {
+  margin: 50px 0;
+}
+#about_page_icon .about_page_icon_offer .about_page_icon_offer_info h4 {
+  font-weight: 650;
+  font-size: 45px;
+  line-height: 46px;
+  color: var(--primary-1st-Color);
+}
+#about_page_icon .about_page_icon_offer .about_page_icon_offer_info p {
+  margin-top: 3%;
+  font-size: 28px;
+  line-height: 28px;
+  color: var(--Paragraph-Color);
+}
+/* about page icon offer css scetion end */
+
+
+/* skill css scetion start */
+
+#skill h5 {
+  color: var(--primary-1st-Color);
+  font-size: 20px;
+  border: 1px solid var(--primary-1st-Color);
+  border-radius: 100%;
+}
+#skill .skill-card .skill{
+  color: var(--primary-1st-Color);
+}
+#skill .skill-card {
+    background: var(--common-white);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+#skill .skill-card:hover {
+    transform: translateY(-5px);
+}
+
+#skill .skill-icon {
+    width: 40px; 
+    height: auto;
+}
+
+#skill .skill-card h4 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+#skill .skill-card p {
+    line-height: 1.5;
+}
+
+/* skill css scetion end */
+
+/* portfolio css scetion start */
+#portfolio h5 {
+  color: var(--primary-1st-Color);
+  font-size: 20px;
+  border: 1px solid var(--primary-1st-Color);
+  border-radius: 100%;
+}
+/* portfolio css scetion end */
+
+
+/* review css scetion start */
+#review h5 {
+  color: var(--primary-1st-Color);
+  font-size: 20px;
+  border: 1px solid var(--primary-1st-Color);
+  border-radius: 100%;
+}
+#review .testimonial-card {
+    background-color: var(--common-white);
+    border-radius: 16px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.02); 
+    border: 1px solid rgba(0,0,0,0.02);
+}
+#review .stars .bi-star-fill {
+    color: var(--primary-2nd-Color); 
+    font-size: 1.1rem;
+    margin-right: 3px;
+}
+#review .review-text {
+    color: var(--primary-Text-Color);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+#review .profile-img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+#review .author-name {
+    color: var(--common-black);
+    font-weight: 700;
+    font-size: 1rem;
+}
+#review .author-role {
+    color: #737e8b;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+/* review css scetion end */
+
+
+/* contact css scetion start */
+#cintact .outline-badge {
+    border: 1px solid var(--primary-1st-Color);
+    color: var(--primary-1st-Color);
+    background: transparent;
+    padding: 6px 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+#cintact .text-success {
+    color: var(--primary-1st-Color) !important;
+}
+#cintact .bg-success {
+    background-color: var(--primary-1st-Color) ;
+}
+#cintact .icon-box {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+}
+#cintact .icon-box:hover {
+  background-color: var(--primary-1st-Color);
+  color: var(--common-white);
+}
+#cintact .custom-input {
+    padding: 14px 20px;
+    border-radius: 18px;
+    border: 1px solid var(--primary-1st-Color);
+    font-size: 15px;
+    box-shadow: none !important;
+    transition: 0.3s;
+}
+#cintact .custom-input::placeholder {
+    color: var(--primary-3d-Color);
+}
+#cintact .custom-input:focus {
+    border-color: var(--primary-1st-Color);
+    outline: none;
+}
+#cintact .custom-btn {
+    background-color: var(--primary-1st-Color);
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: opacity 0.3s ease;
+}
+#cintact .custom-btn:hover {
+    opacity: 0.9;
+    background-color: var(--primary-1st-Color);
+}
+/* contact css scetion end */
+
+
+
+
+
+
+
+  /*======== common css section rnd ========*/
